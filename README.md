@@ -15,7 +15,7 @@
 - [GitHub 下载最新版（1.0.0 EXE）](https://github.com/awesomehy/DNAEquipManager/releases/download/v1.0.0/DNAEquipManager.exe)
 - [Gitee 下载最新版（1.0.0 EXE，国内镜像）](https://gitee.com/awesomehy/DNAEquipManager/releases/download/v1.0.0/DNAEquipManager.exe)
 
-已安装用户可点击客户端左下角【检查更新】。侧栏显示当前版本，有更高版本时单独提示【有新版本】。
+点击客户端左下角【检查更新】获取可用新版；侧栏始终显示当前版本。
 
 ### 开始使用
 
