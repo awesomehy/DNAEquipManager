@@ -6,7 +6,16 @@
 
 ![阵容装备界面：主 C 与两名魅影分别查看穿戴，点击部位开始比较](preview.webp)
 
-## 从这里开始
+## 快速开始
+
+### 下载最新版
+
+当前正式版本：**v1.0.0**。下载 `.exe` 后直接运行，无需安装 Python。
+
+- [GitHub 下载最新版（1.0.0 EXE）](https://github.com/awesomehy/DNAEquipManager/releases/download/v1.0.0/DNAEquipManager.exe)
+- [Gitee 下载最新版（1.0.0 EXE，国内镜像）](https://gitee.com/awesomehy/DNAEquipManager/releases/download/v1.0.0/DNAEquipManager.exe)
+
+### 开始使用
 
 1. **选阵容**：在顶部选择自己的完整阵容预设，确认主 C 和两名魅影。
 2. **配装备**：一键择优并预览换装结果，或点击装备部位，逐件比较后替换。
@@ -45,7 +54,7 @@
 <details>
 <summary><strong>装备比较：当前穿戴与候选并排看</strong></summary>
 
-候选来自背包、仓库和临时背包。分别显示有效词条、有效太古、暗金是否有效，以及精锻和孔位信息；不展示内部排序分值。
+候选来自背包、仓库和临时背包。分别显示有效词条、有效太古、暗金是否有效，以及精锻和孔位信息；装备评分用于排序，并以箭头标注相对当前装备的高低。
 
 ![同部位装备并排比较，右侧为可替换装备列表](assets/screenshots/equipment-compare.webp)
 
