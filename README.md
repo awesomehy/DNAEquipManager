@@ -10,10 +10,10 @@
 
 ### 下载最新版
 
-当前正式版本：**v1.0.0**。下载 `.exe` 后直接运行，无需安装 Python。
+当前正式版本：**v1.0.1**。下载 `.exe` 后直接运行，无需安装 Python。
 
-- [GitHub 下载最新版（1.0.0 EXE）](https://github.com/awesomehy/DNAEquipManager/releases/download/v1.0.0/DNAEquipManager.exe)
-- [Gitee 下载最新版（1.0.0 EXE，国内镜像）](https://gitee.com/awesomehy/DNAEquipManager/releases/download/v1.0.0/DNAEquipManager.exe)
+- [GitHub 下载最新版（1.0.1 EXE）](https://github.com/awesomehy/DNAEquipManager/releases/download/v1.0.1/DNAEquipManager.exe)
+- [Gitee 下载最新版（1.0.1 EXE，国内镜像）](https://gitee.com/awesomehy/DNAEquipManager/releases/download/v1.0.1/DNAEquipManager.exe)
 
 点击客户端左下角【检查更新】获取可用新版；侧栏始终显示当前版本。
 
